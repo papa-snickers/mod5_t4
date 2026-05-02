@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Купить продукты",
+    "description": "Молоко, хлеб, яйца",
+    "isCompleted": false
+  },
+  {
+    "title": "Сделать домашнее задание",
+    "description": "Практика по Android Studio",
+    "isCompleted": false
+  },
+  {
+    "title": "Позвонить другу",
+    "description": "Обсудить планы на выходные",
+    "isCompleted": true
+  },
+  {
+    "title": "Прочитать книгу",
+    "description": "Глава 5 по архитектуре Android",
+    "isCompleted": false
+  },
+  {
+    "title": "Уборка в комнате",
+    "description": "Пропылесосить и протереть пыль",
+    "isCompleted": true
+  }
+]
